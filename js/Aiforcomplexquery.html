@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI for Complex Calculations</title>
+
+    <link rel="stylesheet" href="assets/css/AI.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Complex Calculator</h1>
+            <p>Ask any complex calculation or math problem</p>
+        </header>
+
+        <main>
+            <div class="model-selection">
+                <label for="model-select">Choose AI Model:</label>
+                <select id="model-select">
+                    <option value="openai/gpt-3.5-turbo">GPT-3.5 Turbo</option>
+                    <option value="anthropic/claude-instant-1">Claude Instant</option>
+                    <option value="google/palm-2-chat-bison">PaLM 2 Chat</option>
+                    <option value="meta-llama/llama-2-13b-chat">Llama 2 13B</option>
+                </select>
+            </div>
+
+            <div class="chat-container">
+                <div id="chat-messages">
+                    <div class="message system">
+                        <div class="message-content">
+                            <p>Hello! I'm your AI calculator assistant. Ask me any complex calculation or math problem.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-area">
+                    <textarea id="user-input" placeholder="Type your calculation or math problem here..."></textarea>
+                    <button id="send-button">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by OpenRouter API • <a href="./index.html">Back to Calculator</a></p>
+        </footer>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/aiforcomplexquery.js"></script>
+</body>
+</html>
